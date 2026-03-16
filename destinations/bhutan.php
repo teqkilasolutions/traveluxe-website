@@ -1,0 +1,19 @@
+<?php
+$dest = [
+    'title' => 'Bhutan',
+    'subtitle' => 'Asia Destination',
+    'tagline' => 'Land of the Thunder Dragon.',
+    'hero_img' => 'https://images.unsplash.com/photo-1553856622-d1b352e9a211?w=1600&q=80',
+    'price' => '₹65,000',
+    'duration' => '6N/7D',
+    'type' => 'explore',
+    'type_tag' => 'Asia',
+    'description' => "Discover the magic of Bhutan with our meticulously planned international packages. Bhutan offers world-class experiences, stunning sights, and a vibrant culture. Traveluxe ensures a luxurious and hassle-free journey across the globe.",
+    'highlights' => json_decode('[["bi-calendar3", "Season", "Flexible"], ["bi-airplane", "Flights", "Included in Packages"], ["bi-clock", "Duration", "6N/7D"], ["bi-globe", "Region", "Asia"]]', true),
+    'gallery' => json_decode('["https://images.unsplash.com/photo-1553856622-d1b352e9a211?w=1600&q=80", "https://images.unsplash.com/photo-1553856622-d1b352e9a211?w=1600&q=80", "https://images.unsplash.com/photo-1553856622-d1b352e9a211?w=1600&q=80", "https://images.unsplash.com/photo-1553856622-d1b352e9a211?w=1600&q=80", "https://images.unsplash.com/photo-1553856622-d1b352e9a211?w=1600&q=80", "https://images.unsplash.com/photo-1553856622-d1b352e9a211?w=1600&q=80"]', true),
+    'itinerary' => json_decode('[{"title": "Arrival in Bhutan", "summary": "Welcome to your destination", "morning": "Arrive at the nearest airport to Bhutan. Meet our representative.", "afternoon": "Transfer to your hotel/resort and check in.", "evening": "Relax and explore the local surroundings at your own pace."}, {"title": "Day 2 - City Sightseeing", "summary": "Highlights of Bhutan", "morning": "After breakfast, embark on a comprehensive city tour visiting iconic landmarks.", "afternoon": "Wander through the famous streets and enjoy shopping.", "evening": "Experience the local nightlife or enjoy a relaxed fine-dining experience."}, {"title": "Day 3 - City Sightseeing", "summary": "Highlights of Bhutan", "morning": "After breakfast, embark on a comprehensive city tour visiting iconic landmarks.", "afternoon": "Wander through the famous streets and enjoy shopping.", "evening": "Experience the local nightlife or enjoy a relaxed fine-dining experience."}, {"title": "Day 4 - City Sightseeing", "summary": "Highlights of Bhutan", "morning": "After breakfast, embark on a comprehensive city tour visiting iconic landmarks.", "afternoon": "Wander through the famous streets and enjoy shopping.", "evening": "Experience the local nightlife or enjoy a relaxed fine-dining experience."}, {"title": "Day 5 - City Sightseeing", "summary": "Highlights of Bhutan", "morning": "After breakfast, embark on a comprehensive city tour visiting iconic landmarks.", "afternoon": "Wander through the famous streets and enjoy shopping.", "evening": "Experience the local nightlife or enjoy a relaxed fine-dining experience."}, {"title": "Day 6 - City Sightseeing", "summary": "Highlights of Bhutan", "morning": "After breakfast, embark on a comprehensive city tour visiting iconic landmarks.", "afternoon": "Wander through the famous streets and enjoy shopping.", "evening": "Experience the local nightlife or enjoy a relaxed fine-dining experience."}, {"title": "Departure", "summary": "Journey Home", "morning": "Enjoy your final breakfast at the hotel.", "afternoon": "Transfer to the airport or station for your journey back from Bhutan.", "evening": "Onward journey with incredible memories."}]', true),
+    'packages' => json_decode('[{"name": "Bhutan Explorer", "price": "From \u20b965,000", "nights": "6N/7D", "featured": false, "includes": ["4-Star Hotel", "Daily Breakfast", "Airport Transfers", "City Tour"]}, {"name": "Premium Bhutan Experience", "price": "Contact Us", "nights": "6N/7D", "featured": true, "includes": ["Luxury Resort", "All Meals", "Private Guide", "Special Dinners"]}]', true),
+    'root' => '../'
+];
+include '../assets/dest-template.php';
+?>

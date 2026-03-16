@@ -1,0 +1,15 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 21" width="112" height="21">
+	<title>New Project</title>
+	<defs>
+		<image  width="112" height="21" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHAAAAAVAQMAAACkF/jhAAAAAXNSR0IB2cksfwAAAANQTFRF////p8QbyAAAAA1JREFUeJxjYBgFZAIAATsAAVlIoLUAAAAASUVORK5CYII="/>
+	</defs>
+	<style>
+		tspan { white-space:pre } 
+		.t0 { font-size: 24px;fill: #ffffff;font-weight: 400;font-family: "DaysOne-Regular", "Days One" } 
+	</style>
+	<use id="Background" href="#img1" x="0" y="0"/>
+	<text id="TRAVELUXE" style="transform: matrix(.647,0,0,.647,1.647,14.65)" >
+		<tspan x="0" y="0" class="t0">T</tspan><tspan  y="0" class="t0">R</tspan><tspan  y="0" class="t0">A</tspan><tspan  y="0" class="t0">V</tspan><tspan  y="0" class="t0">E</tspan><tspan  y="0" class="t0">L</tspan><tspan  y="0" class="t0">U</tspan><tspan  y="0" class="t0">X</tspan><tspan  y="0" class="t0">E
+</tspan>
+	</text>
+</svg>

@@ -1,0 +1,81 @@
+﻿Project Overview
+Update the existing traveluxe.com website with new pages and features while keeping the current design, color scheme, and layout completely intact. All changes should blend seamlessly with the existing site aesthetics.
+Core Changes Required
+1. Navigation Menu Updates
+Remove: "Exclusive Packages" link from main navigation
+Rename: Change "Holiday Packages" to "Domestic Packages"
+Add: "Testimonials" link to main navigation
+Keep: All other existing navigation items
+2. Explore Destinations Page (NEW)
+Create a comprehensive "Explore Destinations" page that includes:
+All destination pages (create individual pages for each destination)
+Destinations should be organized by categories (continents/regions)
+Each destination should have its own dedicated page with consistent layout
+Link all destination pages properly
+3. Domestic Packages Section
+Transform "Holiday Packages" into "Domestic Packages" with:
+20 major Indian cities organized into 3 main categories:
+Mountains: Manali, Shimla, Darjeeling, Mussoorie, Nainital, Gulmarg, Leh-Ladakh, Auli
+Beaches: Goa, Gokarna, Puducherry, Andaman, Varkala, Kovalam, Diu, Tarkarli
+Plains: Delhi, Agra, Jaipur, Udaipur, Varanasi, Amritsar, Kolkata, Chennai
+Card-based layout (similar to Pickyourtrail.com style)
+Each card shows: city image, name, short description
+Clicking card goes to city package page
+Add category tabs/filters at top to toggle between Mountains/Beaches/Plains
+4. Honeymoon Destinations Pages
+Create dedicated pages for all honeymoon destinations:
+Include popular honeymoon spots (both domestic and international)
+Each destination gets its own honeymoon-specific page
+Consistent layout: gallery, packages, ideal for couples, romantic activities
+Link from main navigation under "Honeymoon Theme Packages"
+5. Testimonials Page with Interactive Collage
+Create a new "Testimonials" page featuring:
+Masonry/collage-style photo grid layout
+Customer photos in various sizes (like Pinterest-style)
+Hover effect: When hovering over any photo, a smooth overlay pops up showing:
+Customer name
+Destination visited
+Short testimonial quote (2-3 lines)
+Subtle animations (fade-in/slide-up) on hover
+Fully responsive (works on mobile, tablet, desktop)
+6. Destination Link Behavior
+The "Destinations" link in navigation should NOT go to a new page
+Instead, it should smooth-scroll down to the Destinations section on the homepage
+Implement smooth scroll animation
+7. Page Linking Requirements
+Link all pages properly - no broken links
+Ensure footer links are updated
+All new pages should be accessible from navigation
+Maintain proper SEO structure (H1, H2, etc.)
+Technical Specifications
+Design Constraints
+✅ Preserve existing traveluxe.com design (colors, fonts, spacing, layout)
+✅ New elements should match current site aesthetics
+✅ Use existing CSS variables and component styles
+✅ Maintain responsive design across all devices
+Interactive Features Needed
+Smooth scroll for Destinations link
+Filter tabs for Domestic Packages categories (Mountains/Beaches/Plains)
+Hover overlay effects on Testimonials collage
+Masonry grid layout for testimonials
+Content Structure
+Domestic Packages: 20 cities with placeholder content initially
+Honeymoon Pages: Create structure, populate with sample content
+Testimonials: Placeholder photos and quotes (from Unsplash or sample data)
+Destination Pages: Create all page files with basic structure
+Success Criteria
+Navigation updated (Exclusive removed, Domestic renamed, Testimonials added)
+Explore Destinations page exists with all destination subpages
+Domestic Packages section shows 20 cities with working category filters
+All honeymoon destination pages created
+Testimonials page has working collage with hover effects
+Destinations link smooth-scrolls to homepage section
+All links work correctly
+Site maintains original traveluxe.com look and feel
+Inspiration Reference
+Take design inspiration from pickyourtrail.com for:
+Card layouts
+Category filtering
+Photo collage styling
+Hover effects
+But adapt everything to match traveluxe.com's existing color scheme and branding.
